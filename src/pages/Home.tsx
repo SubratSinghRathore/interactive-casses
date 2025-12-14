@@ -18,6 +18,13 @@ const galleryImages = [
 
 const courses = [
   {
+    title: "Classes 1-8",
+    description: "Comprehensive coaching for primary students with focus on internal and board exams",
+    subjects: ["Mathematics", "Science", "English", "Social Studies"],
+    icon: GraduationCap,
+    color: "from-green-500 to-green-600"
+  },
+  {
     title: "Classes 9-12",
     description: "Comprehensive coaching for senior secondary students with focus on board exams",
     subjects: ["Mathematics", "Science", "English", "Social Studies"],
@@ -75,7 +82,7 @@ const Home = () => {
               Geniuses Are Not Born, They Are Nurtured!
             </p>
             <p className="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto mb-8">
-              Quality coaching for Classes 9-12 and competitive exams including SSC, Railway NTPC, and UP Police. Experience practical, activity-based learning for lifelong success.
+              Quality coaching for Classes 1-12 and competitive exams including SSC, Railway NTPC, and UP Police. Experience practical, activity-based learning for lifelong success.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-8">
