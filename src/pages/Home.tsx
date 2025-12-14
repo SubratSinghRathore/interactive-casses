@@ -75,7 +75,7 @@ const Home = () => {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-4">
               Welcome to{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">
-                Interactive Classes
+                INTERACTIVE CLASSES
               </span>
             </h1>
             <p className="text-cyan-400 font-medium text-lg mb-4">
