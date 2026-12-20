@@ -1,4 +1,312 @@
+
 <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>503 - Service Unavailable | Interactive Classes</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 22px 7%;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        main {
+            flex: 1;
+            width: 90%;
+            max-width: 900px;
+            margin: 65px auto;
+        }
+
+        .error-code {
+            font-size: 14px;
+            font-weight: 600;
+            color: #64748b;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(30px, 5vw, 46px);
+            font-weight: 600;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+
+        .description {
+            font-size: 16px;
+            color: #64748b;
+            line-height: 1.8;
+            max-width: 750px;
+        }
+
+        .status-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            margin: 35px 0;
+            padding: 35px 15px;
+        }
+
+        .status {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .status:not(:last-child) {
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .symbol {
+            width: 58px;
+            height: 58px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .success {
+            color: #16a34a;
+            background: #dcfce7;
+        }
+
+        .failure {
+            color: #dc2626;
+            background: #fee2e2;
+        }
+
+        .warning {
+            color: #d97706;
+            background: #fef3c7;
+        }
+
+        .status h3 {
+            font-size: 17px;
+            margin-bottom: 9px;
+        }
+
+        .status p {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 8px;
+        }
+
+        .status-label {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .green { color: #16a34a; }
+        .red { color: #dc2626; }
+        .orange { color: #d97706; }
+
+        .information {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            margin-bottom: 35px;
+        }
+
+        .information h2 {
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .information p {
+            color: #64748b;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .maintenance {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: #fff7ed;
+            border: 1px solid #fed7aa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            color: #9a3412;
+            line-height: 1.6;
+        }
+
+        .spinner {
+            flex-shrink: 0;
+            width: 25px;
+            height: 25px;
+            border: 3px solid #fed7aa;
+            border-top-color: #ea580c;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        button {
+            padding: 13px 25px;
+            border: none;
+            border-radius: 6px;
+            background: #2563eb;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            border-top: 1px solid #e2e8f0;
+            text-align: center;
+            padding: 25px;
+            color: #94a3b8;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 35px auto;
+            }
+
+            .status-container,
+            .information {
+                grid-template-columns: 1fr;
+            }
+
+            .status:not(:last-child) {
+                border-right: none;
+                border-bottom: 1px solid #e2e8f0;
+            }
+
+            .status {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Interactive Classes
+    </header>
+
+    <main>
+
+        <div class="error-code">
+            ERROR 503 — SERVICE UNAVAILABLE
+        </div>
+
+        <h1>Temporarily unavailable</h1>
+
+        <p class="description">
+            www.interactiveclasses.in is temporarily unavailable
+            due to website maintenance and a Content Delivery
+            Network (CDN) connectivity issue.
+        </p>
+
+        <div class="status-container">
+
+            <div class="status">
+                <div class="symbol success">&#10003;</div>
+                <h3>Your Browser</h3>
+                <p>Client Connection</p>
+                <span class="status-label green">Page Loaded</span>
+            </div>
+
+            <div class="status">
+                <div class="symbol failure">&#10005;</div>
+                <h3>CDN Network</h3>
+                <p>Content Delivery Network</p>
+                <span class="status-label red">Connection Error</span>
+            </div>
+
+            <div class="status">
+                <div class="symbol warning">!</div>
+                <h3>Host Server</h3>
+                <p>interactiveclasses.in</p>
+                <span class="status-label orange">Maintenance</span>
+            </div>
+
+        </div>
+
+        <div class="information">
+
+            <section>
+                <h2>What happened?</h2>
+                <p>
+                    The website is currently undergoing maintenance.
+                    A CDN connectivity issue is preventing normal
+                    access to the website and its resources.
+                </p>
+            </section>
+
+            <section>
+                <h2>What can I do?</h2>
+                <p>
+                    Please try accessing the website again after
+                    some time. We apologize for the inconvenience
+                    and appreciate your patience.
+                </p>
+            </section>
+
+        </div>
+
+        <div class="maintenance">
+            <div class="spinner"></div>
+            <div>
+                <strong>Maintenance in progress</strong>
+                <p>Normal services will resume once maintenance is complete.</p>
+            </div>
+        </div>
+
+        <button onclick="window.location.reload()">
+            &#8635; Retry Connection
+        </button>
+
+    </main>
+
+    <footer>
+        www.interactiveclasses.in<br>
+        HTTP 503 | CDN Connectivity Error<br>
+        &copy; 2026 Interactive Classes
+    </footer>
+
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -22,4 +330,4 @@
   <script type="module" src="/src/main.tsx"></script>
 </body>
 
-</html>
+</html> -->
